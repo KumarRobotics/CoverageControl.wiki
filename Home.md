@@ -1,1 +1,1 @@
-Welcome to the CoverageControl wiki!
+See full documentation at https://kumarrobotics.github.io/CoverageControl/
